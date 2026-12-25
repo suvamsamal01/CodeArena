@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up — CodeArena</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/landing.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="signup">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-3" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header"></header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"></div>
+
+  <main id="main-content" class="auth-page-main">
+    <div class="container">
+      <div class="glass-card auth-card">
+        <div class="auth-card-head">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Get Started</div>
+          <h1 class="auth-title">Create your <span class="gradient-text">CodeArena</span> account</h1>
+          <p class="auth-subtitle">Track solved problems, streaks, contests, and submissions across devices.</p>
+        </div>
+
+        <button type="button" class="btn-google" id="google-signin-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/>
+            <path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/>
+            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
+          </svg>
+          <span>Continue with Google</span>
+        </button>
+
+        <div class="auth-hint" id="firebase-status-hint" hidden></div>
+        <div class="auth-error" id="auth-error" role="alert" hidden></div>
+
+        <div class="auth-divider"><span>or register with email</span></div>
+
+        <form class="profile-form" id="auth-form">
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="auth-name">Full Name</label>
+              <input id="auth-name" type="text" class="form-input" placeholder="Aarav Sharma" minlength="2" maxlength="60" required />
+            </div>
+            <div class="form-field">
+              <label for="auth-handle">Handle</label>
+              <input id="auth-handle" type="text" class="form-input mono" placeholder="aarav_dev" pattern="[a-zA-Z0-9_-]{3,28}" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="auth-email">Email</label>
+            <input id="auth-email" type="email" class="form-input" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+          <div class="form-field">
+            <label for="auth-password">Password</label>
+            <input id="auth-password" type="password" class="form-input" placeholder="Minimum 8 characters" minlength="8" autocomplete="new-password" required />
+          </div>
+          <button type="submit" class="btn btn-primary" id="auth-submit-btn" style="width: 100%; margin-top: 0.35rem;">
+            Create Account
+          </button>
+        </form>
+
+        <p class="auth-switch">
+          Already have an account? <a href="./login.html">Sign In</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="../js/modules/auth-pages.js"></script>
+</body>
+</html>

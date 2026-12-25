@@ -1,0 +1,17 @@
+{
+  "id": "CA-146",
+  "slug": "lru-cache",
+  "title": "LRU Cache",
+  "difficulty": "Medium",
+  "topics": ["Design", "Hash Map"],
+  "targetTime": "O(1)",
+  "description": "Design a data structure following Least Recently Used (LRU) eviction with O(1) average time complexity for both get and put operations.",
+  "examples": [
+    "put(1,1), put(2,2), get(1) -> 1, put(3,3) evicts 2, get(2) -> -1"
+  ],
+  "constraints": [
+    "1 <= capacity <= 3000",
+    "At most 2 * 10^5 calls to get and put"
+  ],
+  "hint": "Combine a hash map with a doubly linked list (or JavaScript Map insertion ordering)."
+}

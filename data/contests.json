@@ -1,0 +1,46 @@
+[
+  {
+    "id": "weekly-104",
+    "title": "Weekly Arena #104",
+    "category": "Weekly",
+    "schedule": "Sat · 8:00 PM IST · 90 min · 4 Problems",
+    "duration": "90 min",
+    "problems": 4,
+    "difficulty": "All Levels",
+    "badge": "Rated",
+    "description": "Balanced four-problem set ranging from Easy array warmups to a Hard graph/DP finisher."
+  },
+  {
+    "id": "biweekly-42",
+    "title": "Biweekly Speedrun #42",
+    "category": "Biweekly",
+    "schedule": "Next Wed · 7:30 PM IST · 60 min · 3 Problems",
+    "duration": "60 min",
+    "problems": 3,
+    "difficulty": "Easy → Medium",
+    "badge": "Rated",
+    "description": "Fast-paced implementation round designed to sharpen speed, edge-case testing, and accuracy."
+  },
+  {
+    "id": "graph-challenge",
+    "title": "Graph Theory Sprint",
+    "category": "Special",
+    "schedule": "Next Sun · 10:00 AM IST · 120 min · 5 Problems",
+    "duration": "120 min",
+    "problems": 5,
+    "difficulty": "Medium → Hard",
+    "badge": "Special",
+    "description": "Deep-dive contest focused on BFS/DFS, shortest paths, topological ordering, and DSU."
+  },
+  {
+    "id": "dp-bootcamp-cup",
+    "title": "DP Pattern Cup",
+    "category": "Special",
+    "schedule": "In 2 Weeks · 8:00 PM IST · 105 min · 4 Problems",
+    "duration": "105 min",
+    "problems": 4,
+    "difficulty": "Medium → Hard",
+    "badge": "Unrated",
+    "description": "Practice round centered on state transitions, knapsack variants, and interval DP."
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "primaryNav": [
+    { "id": "home", "label": "Home", "href": "index.html", "pages": ["home"] },
+    { "id": "dashboard", "label": "Dashboard", "href": "pages/dashboard.html", "pages": ["dashboard"] },
+    { "id": "practice", "label": "Practice", "href": "pages/practice.html", "pages": ["practice"] },
+    { "id": "playground", "label": "Playground", "href": "pages/playground.html", "pages": ["playground"] },
+    { "id": "ai-assistant", "label": "AI", "href": "pages/ai-assistant.html", "pages": ["ai-assistant"] },
+    { "id": "interview", "label": "Interview", "href": "pages/interview.html", "pages": ["interview"] },
+    { "id": "contests", "label": "Contests", "href": "pages/contests.html", "pages": ["contests"] },
+    { "id": "leaderboard", "label": "Ranks", "href": "pages/leaderboard.html", "pages": ["leaderboard"] }
+  ],
+  "navActions": [
+    { "id": "profile", "label": "Profile", "href": "pages/profile.html", "variant": "btn-ghost btn-sm" },
+    { "id": "cta-solve", "label": "Write Code", "href": "pages/playground.html", "variant": "btn-primary btn-sm", "icon": "arrow-right" }
+  ],
+  "footerColumns": [
+    {
+      "title": "Modules",
+      "links": [
+        { "label": "Student Dashboard", "href": "pages/dashboard.html" },
+        { "label": "Practice Library", "href": "pages/practice.html" },
+        { "label": "Code Playground", "href": "pages/playground.html" },
+        { "label": "AI Assistant (Groq)", "href": "pages/ai-assistant.html" },
+        { "label": "Live Contests", "href": "pages/contests.html" },
+        { "label": "Leaderboard & Tiers", "href": "pages/leaderboard.html" },
+        { "label": "Learning & Quizzes", "href": "pages/learning.html" },
+        { "label": "Community Forum", "href": "pages/community.html" },
+        { "label": "Admin Dashboard", "href": "pages/admin.html" }
+      ]
+    },
+    {
+      "title": "Platform",
+      "links": [
+        { "label": "Home Showcase", "href": "index.html" },
+        { "label": "Badges & Certificates", "href": "pages/achievements.html" },
+        { "label": "Mock Interview", "href": "pages/interview.html" },
+        { "label": "Platform Modules", "href": "pages/roadmap.html" },
+        { "label": "Developer Profile", "href": "pages/profile.html" }
+      ]
+    },
+    {
+      "title": "Architecture",
+      "links": [
+        { "label": "Code Editor Spec", "modal": "editor" },
+        { "label": "Backend & Judge0", "modal": "backend" },
+        { "label": "FAQ", "href": "index.html#faq" },
+        { "label": "Tracks", "href": "index.html#tracks" }
+      ]
+    }
+  ]
+}

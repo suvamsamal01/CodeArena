@@ -1,0 +1,32 @@
+{
+  "id": "CA-001",
+  "slug": "two-sum",
+  "title": "Two Sum",
+  "shortTitle": "Two Sum",
+  "difficulty": "Easy",
+  "topics": ["Arrays", "Hash Map"],
+  "targetTime": "O(n)",
+  "description": "Given an array of integers nums and an integer target, return the indices of the two numbers such that they add up to target. Assume each input has exactly one solution and you may not use the same element twice.",
+  "examples": [
+    "Input: nums = [2, 7, 11, 15], target = 9\nOutput: [0, 1]",
+    "Input: nums = [3, 2, 4], target = 6\nOutput: [1, 2]"
+  ],
+  "constraints": [
+    "2 <= nums.length <= 10^4",
+    "-10^9 <= nums[i], target <= 10^9",
+    "Exactly one valid answer exists"
+  ],
+  "hint": "Store previously seen values and their indices in a hash map so each complement lookup runs in O(1).",
+  "sandbox": {
+    "fnName": "twoSum",
+    "brief": "Return indices of the two numbers that add up to target.",
+    "starterCode": "function twoSum(nums, target) {\n  // Write your solution here\n  const seen = new Map();\n  for (let i = 0; i < nums.length; i++) {\n    const need = target - nums[i];\n    if (seen.has(need)) return [seen.get(need), i];\n    seen.set(nums[i], i);\n  }\n  return [];\n}",
+    "solutionCode": "function twoSum(nums, target) {\n  const seen = new Map();\n  for (let i = 0; i < nums.length; i++) {\n    const complement = target - nums[i];\n    if (seen.has(complement)) {\n      return [seen.get(complement), i];\n    }\n    seen.set(nums[i], i);\n  }\n  return [];\n}",
+    "testCases": [
+      { "label": "Case 1", "args": [[2, 7, 11, 15], 9], "expected": [0, 1], "compareMode": "pair-unordered" },
+      { "label": "Case 2", "args": [[3, 2, 4], 6], "expected": [1, 2], "compareMode": "pair-unordered" },
+      { "label": "Case 3", "args": [[3, 3], 6], "expected": [0, 1], "compareMode": "pair-unordered" },
+      { "label": "Case 4", "args": [[-1, -2, -3, -4, -5], -8], "expected": [2, 4], "compareMode": "pair-unordered" }
+    ]
+  }
+}

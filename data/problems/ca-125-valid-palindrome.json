@@ -1,0 +1,31 @@
+{
+  "id": "CA-125",
+  "slug": "valid-palindrome",
+  "title": "Valid Palindrome",
+  "shortTitle": "Palindrome",
+  "difficulty": "Easy",
+  "topics": ["Two Pointers", "Strings"],
+  "targetTime": "O(n)",
+  "description": "A phrase is a palindrome if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward.",
+  "examples": [
+    "Input: s = \"A man, a plan, a canal: Panama\"\nOutput: true",
+    "Input: s = \"race a car\"\nOutput: false"
+  ],
+  "constraints": [
+    "1 <= s.length <= 2 * 10^5",
+    "s consists only of printable ASCII characters"
+  ],
+  "hint": "Use two pointers from both ends, skipping non-alphanumeric characters and comparing lowercase values.",
+  "sandbox": {
+    "fnName": "isPalindrome",
+    "brief": "Return true if string reads the same ignoring case & punctuation.",
+    "starterCode": "function isPalindrome(s) {\n  const cleaned = s.toLowerCase().replace(/[^a-z0-9]/g, '');\n  let l = 0, r = cleaned.length - 1;\n  while (l < r) {\n    if (cleaned[l] !== cleaned[r]) return false;\n    l++;\n    r--;\n  }\n  return true;\n}",
+    "solutionCode": "function isPalindrome(s) {\n  const clean = s.toLowerCase().replace(/[^a-z0-9]/g, '');\n  let l = 0, r = clean.length - 1;\n  while (l < r) {\n    if (clean[l++] !== clean[r--]) return false;\n  }\n  return true;\n}",
+    "testCases": [
+      { "label": "Case 1", "args": ["A man, a plan, a canal: Panama"], "expected": true },
+      { "label": "Case 2", "args": ["race a car"], "expected": false },
+      { "label": "Case 3", "args": [" "], "expected": true },
+      { "label": "Case 4", "args": ["0P"], "expected": false }
+    ]
+  }
+}

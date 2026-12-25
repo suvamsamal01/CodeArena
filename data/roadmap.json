@@ -1,0 +1,111 @@
+[
+  {
+    "num": 1,
+    "title": "Landing Page & Modular Core",
+    "status": "live",
+    "statusLabel": "Live Now",
+    "summary": "Flagship obsidian & violet landing experience with data-driven JSON configs, dynamic navigation, reusable UI components, and a real in-browser JavaScript sandbox.",
+    "deliverables": [
+      "Scalable CSS token & component system",
+      "JSON data registry (problems, languages, nav, tracks, contests)",
+      "Dynamic navbar, mobile drawer & footer components",
+      "Dedicated modular pages for Dashboard, Practice, Contests, Roadmap, Leaderboard & Profile"
+    ]
+  },
+  {
+    "num": 2,
+    "title": "Student Dashboard",
+    "status": "next",
+    "statusLabel": "Preview Active",
+    "summary": "Personalized learner workspace displaying progress rings, submission activity, streaks, bookmarks, and quick resume powered by localStorage until Phase 6.",
+    "deliverables": [
+      "Difficulty breakdown & solved progress bars",
+      "Live activity log fed by Sandbox runs",
+      "Saved bookmarks & contest reminders panel"
+    ]
+  },
+  {
+    "num": 3,
+    "title": "Coding Problems",
+    "status": "planned",
+    "statusLabel": "Catalog Active",
+    "summary": "Dedicated problems index and rich Quick-View modal with multi-tag filters, bookmarking, solved status badges, and direct sandbox loading.",
+    "deliverables": [
+      "Per-problem JSON files via data/problems/index.json",
+      "Difficulty, topic & status filtering",
+      "Bookmark lists & solved tracking"
+    ]
+  },
+  {
+    "num": 4,
+    "title": "Online Code Editor",
+    "status": "planned",
+    "statusLabel": "Planned",
+    "summary": "Resizable split-pane IDE built on Monaco Editor with multi-language templates, themes, custom test inputs, and keyboard shortcuts.",
+    "deliverables": [
+      "Monaco Editor integration with IntelliSense",
+      "Split-pane resizable workspace",
+      "Custom test case runner UI"
+    ]
+  },
+  {
+    "num": 5,
+    "title": "Authentication",
+    "status": "planned",
+    "statusLabel": "Planned",
+    "summary": "Clean Sign Up, Sign In, password validation, session handling, and protected user routes with profile management.",
+    "deliverables": [
+      "Sign In / Register / Forgot Password flows",
+      "Form validation & accessible error states",
+      "Protected Dashboard & Profile pages"
+    ]
+  },
+  {
+    "num": 6,
+    "title": "Node.js & MongoDB",
+    "status": "planned",
+    "statusLabel": "Planned",
+    "summary": "Production REST API powered by Express and MongoDB schemas for users, problems, submissions, contests, and admin controls.",
+    "deliverables": [
+      "Express API with JWT auth & rate limiting",
+      "MongoDB schemas & indexed queries",
+      "Admin CRUD endpoints for problem authoring"
+    ]
+  },
+  {
+    "num": 7,
+    "title": "Judge0 Execution",
+    "status": "planned",
+    "statusLabel": "Planned",
+    "summary": "Secure sandboxed remote execution via Judge0 supporting JavaScript, Python, C++, and Java with strict memory and CPU limits.",
+    "deliverables": [
+      "Async Judge0 submission queue & polling",
+      "Hidden test-case grading & verdict badges",
+      "TLE, MLE, WA & Compile Error diagnostics"
+    ]
+  },
+  {
+    "num": 8,
+    "title": "Contests & Leaderboard",
+    "status": "planned",
+    "statusLabel": "Preview Active",
+    "summary": "Live rated contests with penalty scoring, real-time ranking tables, Elo recalculation, and public user profiles.",
+    "deliverables": [
+      "Timed contest lobby & problem locking",
+      "Global & friends leaderboard with Elo tiers",
+      "Shareable developer profile cards"
+    ]
+  },
+  {
+    "num": 9,
+    "title": "Test & Deploy",
+    "status": "planned",
+    "statusLabel": "Planned",
+    "summary": "Comprehensive automated testing, security hardening, performance audits, CI/CD, and cloud deployment.",
+    "deliverables": [
+      "Unit, API & end-to-end verification",
+      "Lighthouse performance & accessibility audit",
+      "Production environment & monitoring setup"
+    ]
+  }
+]

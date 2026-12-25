@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Practice Library &amp; Sandbox — CodeArena</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/landing.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="practice">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-3" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header"></header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Practice Module · JSON Driven</div>
+            <h1 class="page-title">Practice <span class="gradient-text">Problems &amp; Sandbox</span></h1>
+            <p class="page-subtitle">
+              Every problem loads from its own JSON file in <code>data/problems/</code>. Filter by difficulty,
+              topic, or status, bookmark favorites, and run live JS assertions right below.
+            </p>
+          </div>
+          <a href="./dashboard.html" class="btn btn-secondary">View My Progress</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" id="sandbox">
+      <div class="container">
+        <div class="section-bar">
+          <h2>Interactive JavaScript Sandbox</h2>
+          <span class="badge badge-live">Passing saves to Dashboard</span>
+        </div>
+
+        <div class="arena-shell" id="live-arena" aria-label="Interactive JavaScript Coding Sandbox">
+          <div class="arena-topbar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="window-dot red"></span>
+              <span class="window-dot amber"></span>
+              <span class="window-dot green"></span>
+            </div>
+            <div class="arena-problem-tabs" id="arena-tabs" role="tablist" aria-label="Playable coding problems"></div>
+          </div>
+
+          <div class="arena-meta-bar">
+            <div class="arena-problem-brief" id="arena-brief"></div>
+            <label class="sr-only" for="arena-lang">Programming language</label>
+            <select id="arena-lang" class="arena-lang-select" aria-label="Select programming language"></select>
+          </div>
+
+          <div class="arena-editor-wrap">
+            <div class="arena-line-numbers" id="arena-lines" aria-hidden="true">1</div>
+            <label class="sr-only" for="arena-code-input">JavaScript code editor</label>
+            <textarea id="arena-code-input" class="arena-textarea" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+          </div>
+
+          <div class="arena-action-bar">
+            <span class="arena-hint-text">Runs real JS locally · Tab to indent · Ctrl+Enter to run</span>
+            <div class="arena-buttons">
+              <button type="button" class="btn btn-ghost btn-sm" id="arena-reset-btn">Reset</button>
+              <button type="button" class="btn btn-outline-glow btn-sm" id="arena-solution-btn">Hint Solution</button>
+              <button type="button" class="btn btn-primary btn-sm" id="arena-run-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                Run Tests
+              </button>
+            </div>
+          </div>
+
+          <div class="arena-output" id="arena-output" aria-live="polite">
+            <div class="arena-output-header">
+              <span class="arena-status-pill">Ready — click Run Tests to execute real assertions</span>
+              <span class="mono" style="color: var(--text-muted); font-size: 0.72rem;" id="arena-runtime">0 ms</span>
+            </div>
+            <div class="arena-cases" id="arena-cases"></div>
+            <div class="arena-console" id="arena-console" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" style="padding-bottom: 3rem;">
+      <div class="container">
+        <div class="section-bar">
+          <h2>Full Problem Catalog</h2>
+          <span class="badge badge-phase">Auto-synced with index.json</span>
+        </div>
+        <div id="practice-table-mount"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="../js/modules/practice.js"></script>
+</body>
+</html>

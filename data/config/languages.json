@@ -1,0 +1,97 @@
+[
+  {
+    "id": "javascript",
+    "label": "JavaScript",
+    "selectLabel": "JavaScript (ES2024)",
+    "extension": ".js",
+    "status": "live",
+    "runner": "browser-js",
+    "commentPrefix": "//",
+    "badge": "In-Browser Run",
+    "starterTemplate": "// JavaScript (runs live in your browser)\nfunction greet(name) {\n  return `Welcome to CodeArena, ${name}!`;\n}\n\nconsole.log(greet('Developer'));\n"
+  },
+  {
+    "id": "python",
+    "label": "Python 3",
+    "selectLabel": "Python 3",
+    "extension": ".py",
+    "status": "editor",
+    "runner": "judge0",
+    "judge0Id": 71,
+    "commentPrefix": "#",
+    "badge": "Judge0 Ready",
+    "starterTemplate": "# Python 3\ndef two_sum(nums, target):\n    seen = {}\n    for i, num in enumerate(nums):\n        need = target - num\n        if need in seen:\n            return [seen[need], i]\n        seen[num] = i\n    return []\n\nprint(two_sum([2, 7, 11, 15], 9))\n"
+  },
+  {
+    "id": "cpp",
+    "label": "C++20",
+    "selectLabel": "C++20",
+    "extension": ".cpp",
+    "status": "editor",
+    "runner": "judge0",
+    "judge0Id": 54,
+    "commentPrefix": "//",
+    "badge": "Judge0 Ready",
+    "starterTemplate": "// C++20\n#include <iostream>\n#include <vector>\n#include <unordered_map>\nusing namespace std;\n\nvector<int> twoSum(const vector<int>& nums, int target) {\n    unordered_map<int, int> seen;\n    for (int i = 0; i < (int)nums.size(); ++i) {\n        int need = target - nums[i];\n        if (seen.count(need)) return {seen[need], i};\n        seen[nums[i]] = i;\n    }\n    return {};\n}\n\nint main() {\n    auto ans = twoSum({2, 7, 11, 15}, 9);\n    cout << ans[0] << \", \" << ans[1] << endl;\n    return 0;\n}\n"
+  },
+  {
+    "id": "java",
+    "label": "Java 21",
+    "selectLabel": "Java 21",
+    "extension": ".java",
+    "status": "editor",
+    "runner": "judge0",
+    "judge0Id": 62,
+    "commentPrefix": "//",
+    "badge": "Judge0 Ready",
+    "starterTemplate": "// Java 21\nimport java.util.*;\n\npublic class Main {\n    public static int[] twoSum(int[] nums, int target) {\n        Map<Integer, Integer> seen = new HashMap<>();\n        for (int i = 0; i < nums.length; i++) {\n            int need = target - nums[i];\n            if (seen.containsKey(need)) return new int[]{seen.get(need), i};\n            seen.put(nums[i], i);\n        }\n        return new int[]{};\n    }\n\n    public static void main(String[] args) {\n        System.out.println(Arrays.toString(twoSum(new int[]{2, 7, 11, 15}, 9)));\n    }\n}\n"
+  },
+  {
+    "id": "typescript",
+    "label": "TypeScript",
+    "selectLabel": "TypeScript",
+    "extension": ".ts",
+    "status": "editor",
+    "runner": "judge0",
+    "judge0Id": 74,
+    "commentPrefix": "//",
+    "badge": "Judge0 Ready",
+    "starterTemplate": "// TypeScript\nfunction twoSum(nums: number[], target: number): number[] {\n  const seen = new Map<number, number>();\n  for (let i = 0; i < nums.length; i++) {\n    const need = target - nums[i];\n    if (seen.has(need)) return [seen.get(need)!, i];\n    seen.set(nums[i], i);\n  }\n  return [];\n}\n\nconsole.log(twoSum([2, 7, 11, 15], 9));\n"
+  },
+  {
+    "id": "c",
+    "label": "C (GCC)",
+    "selectLabel": "C (GCC)",
+    "extension": ".c",
+    "status": "editor",
+    "runner": "judge0",
+    "judge0Id": 50,
+    "commentPrefix": "//",
+    "badge": "Judge0 Ready",
+    "starterTemplate": "// C\n#include <stdio.h>\n\nint main(void) {\n    printf(\"Hello from CodeArena in C!\\n\");\n    return 0;\n}\n"
+  },
+  {
+    "id": "go",
+    "label": "Go",
+    "selectLabel": "Go",
+    "extension": ".go",
+    "status": "editor",
+    "runner": "judge0",
+    "judge0Id": 60,
+    "commentPrefix": "//",
+    "badge": "Judge0 Ready",
+    "starterTemplate": "// Go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n    fmt.Println(\"Hello from CodeArena in Go!\")\n}\n"
+  },
+  {
+    "id": "rust",
+    "label": "Rust",
+    "selectLabel": "Rust",
+    "extension": ".rs",
+    "status": "editor",
+    "runner": "judge0",
+    "judge0Id": 73,
+    "commentPrefix": "//",
+    "badge": "Judge0 Ready",
+    "starterTemplate": "// Rust\nfn main() {\n    println!(\"Hello from CodeArena in Rust!\");\n}\n"
+  }
+]

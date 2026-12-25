@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Achievements, Daily Challenge &amp; Certificates — CodeArena</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/landing.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="achievements">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header"></header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>XP, Badges &amp; Certificates</div>
+            <h1 class="page-title">Achievements &amp; <span class="gradient-text">Daily Challenge</span></h1>
+            <p class="page-subtitle">
+              Earn XP from accepted Judge0 submissions, level up, unlock badges, conquer today’s Daily Challenge,
+              and generate verifiable completion certificates stored in MongoDB.
+            </p>
+          </div>
+          <a href="./practice.html" class="btn btn-primary">Solve Problems</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- XP & Level + Daily Challenge -->
+    <section class="page-section">
+      <div class="container dual-grid">
+        <div class="glass-card panel-card" id="xp-level-card">
+          <div class="panel-head">
+            <div>
+              <h3>XP &amp; Level Progress</h3>
+              <p id="xp-subtitle">Loading your progression from MongoDB...</p>
+            </div>
+            <span class="badge badge-purple" id="xp-level-badge">Level 1</span>
+          </div>
+          <div class="xp-big-row">
+            <strong class="gradient-text" id="xp-total-value">0 XP</strong>
+            <span class="mono" id="xp-next-label">0 / 100 XP</span>
+          </div>
+          <div class="track-progress-bar" style="height: 10px;">
+            <div class="track-progress-fill" id="xp-progress-fill" style="width: 0%;"></div>
+          </div>
+          <div class="mini-stat-row" id="xp-stats-row"></div>
+        </div>
+
+        <div class="glass-card panel-card" id="daily-challenge-card">
+          <div class="panel-head">
+            <div>
+              <h3>Daily Coding Challenge</h3>
+              <p id="daily-date-label">Today’s featured problem</p>
+            </div>
+            <span class="badge badge-live" id="daily-status-badge">+75 Bonus XP</span>
+          </div>
+          <div id="daily-challenge-body">
+            <p class="muted-note">Loading today’s coding challenge...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievement Badges -->
+    <section class="page-section">
+      <div class="container">
+        <div class="section-bar">
+          <h2>Achievement Badges</h2>
+          <span class="badge badge-purple" id="badges-count-badge">0 / 0 Unlocked</span>
+        </div>
+        <div class="badges-grid" id="badges-grid"></div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="page-section" style="padding-bottom: 3rem;">
+      <div class="container">
+        <div class="section-bar">
+          <h2>Learning Path Certificates</h2>
+          <span class="badge badge-phase">Verified in MongoDB</span>
+        </div>
+        <div class="tracks-grid" id="certificates-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="../js/modules/achievements.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "id": "CA-020",
+  "slug": "valid-parentheses",
+  "title": "Valid Parentheses",
+  "shortTitle": "Parentheses",
+  "difficulty": "Easy",
+  "topics": ["Stack", "Strings"],
+  "targetTime": "O(n)",
+  "description": "Given a string containing only parentheses characters '(', ')', '{', '}', '[' and ']', determine if the input string is valid: every open bracket must be closed by the same type in the correct order.",
+  "examples": [
+    "Input: s = \"()[]{}\"\nOutput: true",
+    "Input: s = \"([)]\"\nOutput: false"
+  ],
+  "constraints": [
+    "1 <= s.length <= 10^4",
+    "s consists only of brackets ()[]{}"
+  ],
+  "hint": "Push opening brackets onto a stack. On each closing bracket, verify the top of the stack matches.",
+  "sandbox": {
+    "fnName": "isValid",
+    "brief": "Determine if bracket sequence (), {}, [] is validly nested.",
+    "starterCode": "function isValid(s) {\n  const stack = [];\n  const pairs = { ')': '(', '}': '{', ']': '[' };\n  for (const ch of s) {\n    if (ch in pairs) {\n      if (stack.pop() !== pairs[ch]) return false;\n    } else {\n      stack.push(ch);\n    }\n  }\n  return stack.length === 0;\n}",
+    "solutionCode": "function isValid(s) {\n  const stack = [];\n  const closeToOpen = { ')': '(', '}': '{', ']': '[' };\n  for (const ch of s) {\n    if (closeToOpen[ch]) {\n      if (stack.pop() !== closeToOpen[ch]) return false;\n    } else {\n      stack.push(ch);\n    }\n  }\n  return stack.length === 0;\n}",
+    "testCases": [
+      { "label": "Case 1", "args": ["()[]{}"], "expected": true },
+      { "label": "Case 2", "args": ["(]"], "expected": false },
+      { "label": "Case 3", "args": ["({[]})"], "expected": true },
+      { "label": "Case 4", "args": ["([)]"], "expected": false }
+    ]
+  }
+}

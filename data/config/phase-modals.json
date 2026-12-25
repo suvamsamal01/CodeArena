@@ -1,0 +1,73 @@
+{
+  "auth": {
+    "badge": "Account System",
+    "title": "Account Sign In & Release Updates",
+    "summary": "Cloud authentication with bcrypt password hashing and JWT sessions connects once the Express + MongoDB backend is deployed. No fake login forms are used.",
+    "tiles": [
+      { "label": "Security", "value": "bcrypt + JWT sessions" },
+      { "label": "Profiles", "value": "Public handle & stats" },
+      { "label": "Progress", "value": "Synced across devices" },
+      { "label": "Local Mode", "value": "Profile active in browser" }
+    ],
+    "showEmailForm": true
+  },
+  "dashboard": {
+    "badge": "Student Dashboard",
+    "title": "Student Dashboard",
+    "summary": "Track solved problems, difficulty breakdowns, bookmarks, streaks, and contest reminders persisted in your browser's localStorage.",
+    "tiles": [
+      { "label": "Persistence", "value": "Browser localStorage" },
+      { "label": "Sync", "value": "Updates live with Practice" },
+      { "label": "Backend", "value": "MongoDB adapter ready" },
+      { "label": "Status", "value": "Active" }
+    ],
+    "primaryAction": { "label": "Open Dashboard", "href": "pages/dashboard.html" }
+  },
+  "problems": {
+    "badge": "Problem Library",
+    "title": "Modular JSON Problem Library",
+    "summary": "Every coding problem lives in its own JSON file under data/problems/ and is listed in data/problems/index.json. Add a new JSON file and it automatically appears across Home, Practice, and the Sandbox.",
+    "tiles": [
+      { "label": "Storage", "value": "data/problems/*.json" },
+      { "label": "Registry", "value": "index.json manifest" },
+      { "label": "Filters", "value": "Difficulty, topic & status" },
+      { "label": "Status", "value": "Active" }
+    ],
+    "primaryAction": { "label": "Open Practice", "href": "pages/practice.html" }
+  },
+  "editor": {
+    "badge": "Code Editor",
+    "title": "Multi-Language Playground & Editor",
+    "summary": "Write code in JavaScript, Python 3, C++20, Java 21, TypeScript, C, Go, or Rust directly inside CodeArena. JavaScript runs natively in the browser right now; other languages support full editing, drafts, and snippets with Judge0 IDs preconfigured.",
+    "tiles": [
+      { "label": "Languages", "value": "8 languages selectable" },
+      { "label": "Live Run", "value": "JavaScript in browser" },
+      { "label": "Remote Run", "value": "Judge0 IDs configured" },
+      { "label": "Drafts", "value": "Auto-saved per language" }
+    ],
+    "primaryAction": { "label": "Open Playground", "href": "pages/playground.html" }
+  },
+  "contests": {
+    "badge": "Contests & Ratings",
+    "title": "Coding Contests & Leaderboard",
+    "summary": "Browse upcoming rounds, filter by category, save persistent reminders, and explore Elo rating tiers.",
+    "tiles": [
+      { "label": "Scoring", "value": "Points + time penalty tie-break" },
+      { "label": "Ratings", "value": "Dynamic Elo tier system" },
+      { "label": "Rounds", "value": "Weekly & Biweekly schedules" },
+      { "label": "Status", "value": "Active" }
+    ],
+    "primaryAction": { "label": "Open Contests", "href": "pages/contests.html" }
+  },
+  "backend": {
+    "badge": "Server Execution",
+    "title": "Node.js, MongoDB & Judge0 Integration",
+    "summary": "Connect a Judge0 API endpoint to compile and execute Python, C++, Java, TypeScript, C, Go, and Rust remotely in isolated containers. JavaScript already runs natively in your browser.",
+    "tiles": [
+      { "label": "API Layer", "value": "Node.js + Express REST" },
+      { "label": "Database", "value": "MongoDB indexed collections" },
+      { "label": "Sandbox", "value": "Judge0 container isolation" },
+      { "label": "Config", "value": "data/config/languages.json" }
+    ]
+  }
+}

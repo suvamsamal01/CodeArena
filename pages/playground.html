@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code Playground — CodeArena</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/landing.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="playground">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header"></header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Playground Module · Freeform JS Runner</div>
+            <h1 class="page-title">Write &amp; Run <span class="gradient-text">Code Live</span></h1>
+            <p class="page-subtitle">
+              A clean scratchpad powered by <code>core/runner.js</code>. Write any JavaScript, see live
+              console output and execution time, load templates from <code>data/playground-templates.json</code>,
+              and save snippets locally.
+            </p>
+          </div>
+          <a href="./practice.html" class="btn btn-secondary">Browse Practice Problems</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container pg-layout">
+        <!-- Editor Pane -->
+        <div class="arena-shell pg-editor-shell">
+          <div class="arena-topbar pg-topbar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="window-dot red"></span>
+              <span class="window-dot amber"></span>
+              <span class="window-dot green"></span>
+            </div>
+            <div class="pg-toolbar">
+              <label class="sr-only" for="pg-template">Starter template</label>
+              <select id="pg-template" class="arena-lang-select" aria-label="Choose starter template"></select>
+              <label class="sr-only" for="pg-lang">Programming language</label>
+              <select id="pg-lang" class="arena-lang-select" aria-label="Select programming language"></select>
+            </div>
+          </div>
+
+          <div class="pg-editor-wrap">
+            <div class="arena-line-numbers pg-line-numbers" id="pg-lines" aria-hidden="true">1</div>
+            <label class="sr-only" for="pg-code-input">JavaScript playground editor</label>
+            <textarea
+              id="pg-code-input"
+              class="arena-textarea pg-textarea"
+              spellcheck="false"
+              autocomplete="off"
+              autocapitalize="off"
+              placeholder="// Write your JavaScript code here..."
+            ></textarea>
+          </div>
+
+          <div class="arena-action-bar">
+            <span class="arena-hint-text">Tab to indent · Ctrl+Enter to run · Auto-saves draft</span>
+            <div class="arena-buttons">
+              <button type="button" class="btn btn-ghost btn-sm" id="pg-copy-btn">Copy</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="pg-clear-btn">Clear</button>
+              <button type="button" class="btn btn-primary btn-sm" id="pg-run-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                Run Code
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Output Console Pane -->
+        <div class="glass-card pg-output-shell" aria-live="polite">
+          <div class="pg-output-header">
+            <div style="display: flex; align-items: center; gap: 0.6rem;">
+              <strong style="font-family: var(--font-display);">Console Output</strong>
+              <span class="arena-status-pill" id="pg-status">Ready</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.65rem;">
+              <span class="mono" style="color: var(--text-muted); font-size: 0.74rem;" id="pg-runtime">0 ms</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="pg-clear-output-btn">Clear Output</button>
+            </div>
+          </div>
+          <div class="pg-console-list" id="pg-console-list">
+            <div class="pg-log-line pg-log-muted">Click "Run Code" (or press Ctrl+Enter) to execute your JavaScript.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" style="padding-bottom: 3rem;">
+      <div class="container">
+        <div class="glass-card panel-card">
+          <div class="panel-head">
+            <div>
+              <h3>Saved Snippets</h3>
+              <p>Keep reusable code snippets in your browser's localStorage.</p>
+            </div>
+            <div class="pg-save-bar">
+              <label for="pg-snippet-name" class="sr-only">Snippet name</label>
+              <input id="pg-snippet-name" type="text" class="form-input pg-snippet-input" placeholder="Snippet name (e.g. Binary Search)" maxlength="50" />
+              <button type="button" class="btn btn-outline-glow btn-sm" id="pg-save-btn">Save Snippet</button>
+            </div>
+          </div>
+          <div class="contest-list" id="pg-saved-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="../js/modules/playground.js"></script>
+</body>
+</html>

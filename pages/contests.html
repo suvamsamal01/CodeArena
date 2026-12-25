@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contests — CodeArena</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/landing.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="contests">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header"></header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Contests Module · Preview Schedule</div>
+        <h1 class="page-title">Coding <span class="gradient-text">Contests</span></h1>
+        <p class="page-subtitle">
+          Rounds load from <code>data/contests.json</code>. Save reminders locally right now; live judging
+          and automated Elo updates connect to the backend API.
+        </p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="countdown-box glass-card" style="padding: 1.5rem;">
+          <div>
+            <div class="countdown-label">Next Featured Round</div>
+            <div class="countdown-title" style="font-size: 1.35rem;">Weekly Arena #104</div>
+            <span class="mono" style="font-size: 0.78rem; color: var(--text-muted);">Sat · 8:00 PM IST · 90 min · 4 Problems</span>
+          </div>
+          <div class="countdown-timer" id="contest-countdown">
+            <div class="time-unit"><strong id="cd-days">00</strong><span>Days</span></div>
+            <div class="time-unit"><strong id="cd-hours">00</strong><span>Hrs</span></div>
+            <div class="time-unit"><strong id="cd-mins">00</strong><span>Min</span></div>
+            <div class="time-unit"><strong id="cd-secs">00</strong><span>Sec</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" style="padding-bottom: 3rem;">
+      <div class="container">
+        <div class="section-bar">
+          <h2>Upcoming Rounds</h2>
+          <div class="filter-group" id="contest-filters" role="group" aria-label="Filter contests by category"></div>
+        </div>
+        <div class="contests-grid" id="contests-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="../js/modules/contests.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "dsa-core",
+    "level": "Beginner → Core",
+    "count": "42 Modules",
+    "title": "DSA Foundations",
+    "description": "Master arrays, hash maps, sliding windows, stacks, queues, linked lists, and binary search.",
+    "progress": 72,
+    "syllabus": [
+      "Complexity Analysis (Big-O Time & Space)",
+      "Arrays, Prefix Sums & Two Pointers",
+      "Hash Maps & Frequency Patterns",
+      "Sliding Window Variable & Fixed Frames",
+      "Stacks, Monotonic Stacks & Queues",
+      "Binary Search on Answer Space"
+    ]
+  },
+  {
+    "id": "dp-mastery",
+    "level": "Intermediate",
+    "count": "28 Modules",
+    "title": "Dynamic Programming",
+    "description": "Turn intimidating recursion problems into clean memoized and tabulated state transitions.",
+    "progress": 54,
+    "syllabus": [
+      "1D State Recurrences & House Robber Variants",
+      "Unbounded & 0/1 Knapsack Families",
+      "Grid Paths & Obstacle DP",
+      "Longest Increasing Subsequence Patterns",
+      "Interval & String Edit Distance DP",
+      "State Compression & Space Optimization"
+    ]
+  },
+  {
+    "id": "graphs-trees",
+    "level": "Intermediate → Adv",
+    "count": "30 Modules",
+    "title": "Graphs & Trees",
+    "description": "Build intuition for BFS/DFS, topological sort, shortest paths, Union-Find, and tries.",
+    "progress": 40,
+    "syllabus": [
+      "Tree Traversals, LCA & Serialization",
+      "Connected Components & Flood Fill",
+      "Topological Sort & Cycle Detection",
+      "Dijkstra, Bellman-Ford & 0-1 BFS",
+      "Disjoint Set Union (Union-Find)",
+      "Prefix Tries & Segment Trees"
+    ]
+  },
+  {
+    "id": "interview-sprint",
+    "level": "All Levels",
+    "count": "75 Challenges",
+    "title": "Interview Sprint 75",
+    "description": "A high-signal curated set covering the most frequently tested patterns in technical interviews.",
+    "progress": 64,
+    "syllabus": [
+      "Week 1: Arrays, Strings & Hashing Essentials",
+      "Week 2: Linked Lists, Trees & Recursion",
+      "Week 3: Graphs, Heaps & Backtracking",
+      "Week 4: Dynamic Programming & Intervals",
+      "Mock Timed 60-Minute Arena Rounds"
+    ]
+  }
+]

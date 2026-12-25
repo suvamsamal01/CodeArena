@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — CodeArena</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/landing.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="admin">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header"></header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>RBAC Protected · Admin Only</div>
+        <h1 class="page-title">Admin <span class="gradient-text">Dashboard</span></h1>
+        <p class="page-subtitle">Manage platform analytics, users, problems, contests, and quiz questions backed by MongoDB.</p>
+      </div>
+    </section>
+
+    <section class="page-section" id="admin-gate" hidden>
+      <div class="container">
+        <div class="notice-banner">
+          <span class="badge badge-hard">Admin Required</span>
+          <span>Sign in with an account that has <code>role: "admin"</code> to access Admin Dashboard tools.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" id="admin-content" style="padding-bottom: 3rem;">
+      <div class="container" style="display: flex; flex-direction: column; gap: 1.5rem;">
+        <div class="kpi-grid" id="admin-kpis"></div>
+
+        <div class="dual-grid" style="align-items: start;">
+          <div class="glass-card panel-card">
+            <h3>Create Quiz Question</h3>
+            <form class="profile-form" id="admin-quiz-form">
+              <div class="form-row-2">
+                <div class="form-field"><label for="qz-title">Title</label><input id="qz-title" class="form-input" required /></div>
+                <div class="form-field"><label for="qz-topic">Topic</label><input id="qz-topic" class="form-input" placeholder="Arrays, DP, Graphs" required /></div>
+              </div>
+              <div class="form-field"><label for="qz-question">Question</label><textarea id="qz-question" class="form-textarea" required></textarea></div>
+              <div class="form-field"><label for="qz-options">Options (one per line, 2–6)</label><textarea id="qz-options" class="form-textarea" placeholder="O(1)&#10;O(n)&#10;O(log n)&#10;O(n^2)" required></textarea></div>
+              <div class="form-row-2">
+                <div class="form-field"><label for="qz-correct">Correct Option Index (0-based)</label><input id="qz-correct" type="number" min="0" value="0" class="form-input" required /></div>
+                <div class="form-field"><label for="qz-diff">Difficulty</label><select id="qz-diff" class="form-input"><option>Easy</option><option>Medium</option><option>Hard</option></select></div>
+              </div>
+              <button type="submit" class="btn btn-primary">Add Quiz Question</button>
+            </form>
+          </div>
+
+          <div class="glass-card panel-card">
+            <h3>Registered Users</h3>
+            <div class="contest-list" id="admin-users-list">
+              <p class="muted-note">Loading users...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="../js/modules/admin.js"></script>
+</body>
+</html>

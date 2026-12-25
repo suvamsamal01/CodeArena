@@ -1,0 +1,17 @@
+{
+  "id": "CA-295",
+  "slug": "find-median-stream",
+  "title": "Find Median from Data Stream",
+  "difficulty": "Hard",
+  "topics": ["Heap", "Design"],
+  "targetTime": "O(log n)",
+  "description": "Design a structure supporting addNum(num) from a stream and findMedian() returning the current median in constant time.",
+  "examples": [
+    "addNum(1), addNum(2), findMedian() -> 1.5, addNum(3), findMedian() -> 2"
+  ],
+  "constraints": [
+    "-10^5 <= num <= 10^5",
+    "At least one element before findMedian is called"
+  ],
+  "hint": "Maintain a max-heap for the lower half and a min-heap for the upper half, keeping sizes balanced within 1."
+}

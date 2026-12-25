@@ -1,0 +1,163 @@
+/* ==========================================================================
+   Responsive Breakpoints — Tablet & Mobile
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .hero-copy {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-desc {
+    max-width: 640px;
+  }
+
+  .hero-cta {
+    justify-content: center;
+  }
+
+  .hero-metrics {
+    max-width: 580px;
+  }
+
+  .arena-shell {
+    max-width: 780px;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .tracks-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .roadmap-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 1120px) {
+  .nav-links,
+  .nav-actions {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .bento-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .feature-card.span-2 {
+    grid-column: span 2;
+  }
+
+  .dual-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  :root {
+    --nav-height: 66px;
+  }
+
+  .bento-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .feature-card.span-2 {
+    grid-column: span 1;
+  }
+
+  .tracks-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .roadmap-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .mini-stat-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .phase-info-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.8rem;
+  }
+
+  .countdown-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .problems-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .arena-editor-wrap {
+    grid-template-columns: 36px minmax(0, 1fr);
+  }
+
+  .arena-textarea {
+    font-size: 0.77rem;
+    padding: 0.75rem;
+  }
+
+  .arena-line-numbers {
+    font-size: 0.77rem;
+    padding: 0.75rem 0.4rem 0.75rem 0;
+  }
+}
+
+@media (max-width: 440px) {
+  .roadmap-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-cta {
+    width: 100%;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+  }
+
+  .cta-actions {
+    flex-direction: column;
+  }
+
+  .cta-actions .btn {
+    width: 100%;
+  }
+
+  .contest-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

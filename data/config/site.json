@@ -1,0 +1,21 @@
+{
+  "siteName": "Code",
+  "siteAccent": "Arena",
+  "tagline": "A modern dark-mode coding platform for algorithms, structured tracks, live contests, and multi-language code editing.",
+  "phaseBadge": "Modular Architecture · All Languages Unlocked",
+  "copyright": "© 2026 CodeArena. Crafted for focused problem solvers.",
+  "logoPath": "assets/icons/favicon.svg",
+  "homePath": "index.html",
+  "heroMetrics": [
+    { "id": "modules", "source": "roadmapCount", "label": "Platform Modules" },
+    { "id": "problems", "source": "problemCount", "label": "Problem Files" },
+    { "id": "tracks", "source": "trackCount", "label": "Curated Tracks" }
+  ],
+  "techStack": [
+    { "label": "HTML5 · CSS3 · Vanilla JS", "icon": "code" },
+    { "label": "JSON Data Registry", "icon": "database" },
+    { "label": "Multi-Language Editor", "icon": "terminal" },
+    { "label": "Node.js & Express Ready", "icon": "layers" },
+    { "label": "Judge0 Execution Ready", "icon": "shield" }
+  ]
+}

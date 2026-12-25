@@ -1,0 +1,30 @@
+{
+  "id": "CA-121",
+  "slug": "buy-sell-stock",
+  "title": "Best Time to Buy and Sell Stock",
+  "shortTitle": "Best Stock",
+  "difficulty": "Easy",
+  "topics": ["Arrays", "Greedy"],
+  "targetTime": "O(n)",
+  "description": "You are given an array prices where prices[i] is the price of a stock on day i. Maximize profit by choosing a single day to buy and a later day to sell.",
+  "examples": [
+    "Input: prices = [7,1,5,3,6,4]\nOutput: 5  // buy at 1, sell at 6"
+  ],
+  "constraints": [
+    "1 <= prices.length <= 10^5",
+    "0 <= prices[i] <= 10^4"
+  ],
+  "hint": "Track the lowest price seen so far and update max profit at every subsequent day.",
+  "sandbox": {
+    "fnName": "maxProfit",
+    "brief": "Return maximum profit from one buy and one later sell.",
+    "starterCode": "function maxProfit(prices) {\n  let minPrice = Infinity;\n  let best = 0;\n  for (const price of prices) {\n    if (price < minPrice) minPrice = price;\n    else best = Math.max(best, price - minPrice);\n  }\n  return best;\n}",
+    "solutionCode": "function maxProfit(prices) {\n  let minPrice = Infinity;\n  let best = 0;\n  for (const price of prices) {\n    minPrice = Math.min(minPrice, price);\n    best = Math.max(best, price - minPrice);\n  }\n  return best;\n}",
+    "testCases": [
+      { "label": "Case 1", "args": [[7, 1, 5, 3, 6, 4]], "expected": 5 },
+      { "label": "Case 2", "args": [[7, 6, 4, 3, 1]], "expected": 0 },
+      { "label": "Case 3", "args": [[2, 4, 1, 7]], "expected": 6 },
+      { "label": "Case 4", "args": [[5]], "expected": 0 }
+    ]
+  }
+}

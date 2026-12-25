@@ -1,0 +1,31 @@
+{
+  "id": "CA-003",
+  "slug": "longest-substring",
+  "title": "Longest Substring Without Repeating Characters",
+  "shortTitle": "Longest Substr",
+  "difficulty": "Medium",
+  "topics": ["Sliding Window", "Strings", "Hash Map"],
+  "targetTime": "O(n)",
+  "description": "Given a string s, find the length of the longest substring without repeating characters.",
+  "examples": [
+    "Input: s = \"abcabcbb\"\nOutput: 3  // \"abc\"",
+    "Input: s = \"bbbbb\"\nOutput: 1"
+  ],
+  "constraints": [
+    "0 <= s.length <= 5 * 10^4",
+    "s consists of English letters, digits, symbols and spaces"
+  ],
+  "hint": "Expand a sliding window with right pointer and jump left past the previous index of any duplicate character.",
+  "sandbox": {
+    "fnName": "lengthOfLongestSubstring",
+    "brief": "Return length of longest substring with all unique characters.",
+    "starterCode": "function lengthOfLongestSubstring(s) {\n  const lastSeen = new Map();\n  let left = 0;\n  let best = 0;\n  for (let right = 0; right < s.length; right++) {\n    const ch = s[right];\n    if (lastSeen.has(ch) && lastSeen.get(ch) >= left) {\n      left = lastSeen.get(ch) + 1;\n    }\n    lastSeen.set(ch, right);\n    best = Math.max(best, right - left + 1);\n  }\n  return best;\n}",
+    "solutionCode": "function lengthOfLongestSubstring(s) {\n  const seen = new Map();\n  let l = 0, ans = 0;\n  for (let r = 0; r < s.length; r++) {\n    if (seen.has(s[r])) l = Math.max(l, seen.get(s[r]) + 1);\n    seen.set(s[r], r);\n    ans = Math.max(ans, r - l + 1);\n  }\n  return ans;\n}",
+    "testCases": [
+      { "label": "Case 1", "args": ["abcabcbb"], "expected": 3 },
+      { "label": "Case 2", "args": ["bbbbb"], "expected": 1 },
+      { "label": "Case 3", "args": ["pwwkew"], "expected": 3 },
+      { "label": "Case 4", "args": [""], "expected": 0 }
+    ]
+  }
+}

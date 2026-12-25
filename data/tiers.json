@@ -1,0 +1,7 @@
+[
+  { "code": "GM", "name": "Grandmaster", "note": "Top tier competitive problem solvers", "range": "2400+", "cls": "tier-gm" },
+  { "code": "MS", "name": "Master", "note": "Consistent podium & Hard clears", "range": "2000–2399", "cls": "tier-master" },
+  { "code": "CM", "name": "Candidate", "note": "Fast Medium & solid DP/Graph skills", "range": "1700–1999", "cls": "tier-cand" },
+  { "code": "SP", "name": "Specialist", "note": "Reliable contest performance", "range": "1400–1699", "cls": "tier-spec" },
+  { "code": "AP", "name": "Apprentice", "note": "Building core algorithmic fluency", "range": "< 1400", "cls": "tier-app" }
+]

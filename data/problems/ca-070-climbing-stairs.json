@@ -1,0 +1,30 @@
+{
+  "id": "CA-070",
+  "slug": "climbing-stairs",
+  "title": "Climbing Stairs",
+  "shortTitle": "Climb Stairs",
+  "difficulty": "Easy",
+  "topics": ["DP"],
+  "targetTime": "O(n)",
+  "description": "You are climbing a staircase with n steps. Each time you can either climb 1 or 2 steps. In how many distinct ways can you climb to the top?",
+  "examples": [
+    "Input: n = 2\nOutput: 2  // (1+1, 2)",
+    "Input: n = 3\nOutput: 3  // (1+1+1, 1+2, 2+1)"
+  ],
+  "constraints": [
+    "1 <= n <= 45"
+  ],
+  "hint": "ways(n) = ways(n-1) + ways(n-2) — track just the last two values in O(1) space.",
+  "sandbox": {
+    "fnName": "climbStairs",
+    "brief": "Return number of distinct ways to climb n steps (1 or 2 at a time).",
+    "starterCode": "function climbStairs(n) {\n  if (n <= 2) return n;\n  let prev2 = 1;\n  let prev1 = 2;\n  for (let i = 3; i <= n; i++) {\n    const curr = prev1 + prev2;\n    prev2 = prev1;\n    prev1 = curr;\n  }\n  return prev1;\n}",
+    "solutionCode": "function climbStairs(n) {\n  let a = 1, b = 1;\n  for (let i = 0; i < n; i++) [a, b] = [b, a + b];\n  return a;\n}",
+    "testCases": [
+      { "label": "Case 1", "args": [2], "expected": 2 },
+      { "label": "Case 2", "args": [3], "expected": 3 },
+      { "label": "Case 3", "args": [5], "expected": 8 },
+      { "label": "Case 4", "args": [10], "expected": 89 }
+    ]
+  }
+}

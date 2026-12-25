@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developer Workbench &amp; Mock Interview — CodeArena</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/landing.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="interview">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header"></header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Monaco · Groq Review · GitHub OAuth</div>
+            <h1 class="page-title">Mock Interview &amp; <span class="gradient-text">Dev Workbench</span></h1>
+            <p class="page-subtitle">
+              Full Monaco Editor with syntax highlighting, auto-completion &amp; formatting, timed mock coding
+              interviews with automatic Groq scoring, and real GitHub repository access.
+            </p>
+          </div>
+          <div class="interview-timer-pill glass-card" id="iv-timer-pill">
+            <span class="mono" style="font-size: 0.72rem; color: var(--text-muted);">TIMER</span>
+            <strong class="mono gradient-text" id="iv-timer-display">30:00</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container iv-controls-bar glass-card">
+        <div class="filter-group">
+          <select id="iv-difficulty" class="arena-lang-select filter-select" aria-label="Interview difficulty">
+            <option value="Easy">Easy</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="Hard">Hard</option>
+          </select>
+          <select id="iv-duration" class="arena-lang-select filter-select" aria-label="Duration minutes">
+            <option value="15">15 min</option>
+            <option value="30" selected>30 min</option>
+            <option value="45">45 min</option>
+          </select>
+          <select id="iv-language" class="arena-lang-select filter-select" aria-label="Coding language">
+            <option value="javascript">JavaScript</option>
+            <option value="python">Python 3</option>
+            <option value="cpp">C++</option>
+            <option value="java">Java</option>
+            <option value="c">C</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <button type="button" class="btn btn-primary btn-sm" id="iv-start-btn">Start Mock Interview</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="iv-format-btn">Format Code</button>
+          <button type="button" class="btn btn-outline-glow btn-sm" id="iv-review-btn">AI Code Review</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="iv-debug-btn">Debug Assist</button>
+          <button type="button" class="btn btn-primary btn-sm" id="iv-submit-btn" disabled>Submit &amp; Score</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container iv-layout">
+        <!-- Problem Statement & AI Review Output -->
+        <div class="glass-card panel-card">
+          <div class="panel-head">
+            <div>
+              <h3 id="iv-problem-title">No Active Interview</h3>
+              <p id="iv-problem-meta">Click “Start Mock Interview” to load a timed problem from MongoDB.</p>
+            </div>
+            <span class="badge badge-purple" id="iv-score-badge">Score: —</span>
+          </div>
+          <div id="iv-problem-body">
+            <p class="muted-note">You can also write code directly in Monaco and run <strong>AI Code Review</strong> or <strong>Debug Assist</strong> anytime.</p>
+          </div>
+          <div class="modal-section-label">AI Code Review / Debug Feedback (Groq)</div>
+          <div class="iv-review-output" id="iv-review-output">
+            <p class="muted-note">Review and debug feedback will appear here.</p>
+          </div>
+        </div>
+
+        <!-- Monaco Editor Container -->
+        <div class="glass-card iv-monaco-card">
+          <div class="arena-topbar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="window-dot red"></span>
+              <span class="window-dot amber"></span>
+              <span class="window-dot green"></span>
+            </div>
+            <span class="mono" style="font-size: 0.74rem; color: var(--text-muted);" id="iv-editor-status">Monaco Editor · IntelliSense Enabled</span>
+          </div>
+          <div id="monaco-container" class="monaco-host"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub OAuth Repositories & Past Interviews -->
+    <section class="page-section" style="padding-bottom: 3rem;">
+      <div class="container dual-grid">
+        <div class="glass-card panel-card">
+          <div class="panel-head">
+            <div>
+              <h3>GitHub Repositories</h3>
+              <p id="gh-status-text">Connect GitHub via OAuth to browse your real repositories.</p>
+            </div>
+            <div class="row-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="gh-connect-btn">Connect GitHub</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="gh-disconnect-btn" hidden>Disconnect</button>
+            </div>
+          </div>
+          <div class="contest-list" id="gh-repos-list">
+            <p class="muted-note">No GitHub account connected yet.</p>
+          </div>
+        </div>
+
+        <div class="glass-card panel-card">
+          <div class="panel-head">
+            <div>
+              <h3>Recent Mock Interviews</h3>
+              <p>Persisted sessions and automated Groq scores.</p>
+            </div>
+          </div>
+          <div class="contest-list" id="iv-history-list">
+            <p class="muted-note">Loading interview history...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="../js/modules/interview.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+[
+  { "rank": 1, "handle": "sample_algo_01", "tier": "Grandmaster", "tierCls": "tier-gm", "rating": 2540, "solved": 412, "contests": 38, "streak": 64, "country": "IN" },
+  { "rank": 2, "handle": "sample_dp_dev", "tier": "Master", "tierCls": "tier-master", "rating": 2285, "solved": 365, "contests": 31, "streak": 42, "country": "US" },
+  { "rank": 3, "handle": "sample_graph_io", "tier": "Master", "tierCls": "tier-master", "rating": 2140, "solved": 329, "contests": 27, "streak": 29, "country": "DE" },
+  { "rank": 4, "handle": "sample_bitmask", "tier": "Candidate", "tierCls": "tier-cand", "rating": 1930, "solved": 284, "contests": 22, "streak": 19, "country": "JP" },
+  { "rank": 5, "handle": "sample_trie_hq", "tier": "Candidate", "tierCls": "tier-cand", "rating": 1785, "solved": 241, "contests": 18, "streak": 14, "country": "CA" },
+  { "rank": 6, "handle": "sample_stack_js", "tier": "Specialist", "tierCls": "tier-spec", "rating": 1620, "solved": 188, "contests": 14, "streak": 11, "country": "UK" },
+  { "rank": 7, "handle": "sample_heap_kit", "tier": "Specialist", "tierCls": "tier-spec", "rating": 1480, "solved": 152, "contests": 9, "streak": 7, "country": "SG" },
+  { "rank": 8, "handle": "sample_learner", "tier": "Apprentice", "tierCls": "tier-app", "rating": 1240, "solved": 74, "contests": 4, "streak": 5, "country": "IN" }
+]

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developer Profile — CodeArena</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/landing.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="profile">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-3" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header"></header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Profile Module · Local Preferences</div>
+        <h1 class="page-title">Developer <span class="gradient-text">Profile</span></h1>
+        <p class="page-subtitle">
+          Edit your local profile card, preferred language, and daily goal saved in <code>localStorage</code>.
+        </p>
+      </div>
+    </section>
+
+    <section class="page-section" style="padding-bottom: 3rem;">
+      <div class="container profile-grid">
+        <div class="glass-card profile-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="profile-avatar" id="profile-avatar">AE</div>
+            <div>
+              <h2 id="profile-display-name" style="font-size: 1.45rem;">Arena Explorer</h2>
+              <span class="mono" id="profile-handle-label" style="color: var(--accent-fuchsia); font-size: 0.85rem;">@local_coder</span>
+            </div>
+          </div>
+          <p id="profile-bio-label" style="color: var(--text-secondary); font-size: 0.94rem;"></p>
+          <div class="mini-stat-row" id="profile-stats"></div>
+
+          <div class="modal-section-label" style="margin-top: 0.4rem;">Solved Problems (Local)</div>
+          <div class="contest-list" id="profile-solved-list"></div>
+        </div>
+
+        <div class="glass-card profile-card">
+          <h3>Edit Local Profile &amp; Preferences</h3>
+          <form class="profile-form" id="profile-form">
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="prof-name">Display Name</label>
+                <input id="prof-name" type="text" class="form-input" maxlength="40" required />
+              </div>
+              <div class="form-field">
+                <label for="prof-handle">Handle</label>
+                <input id="prof-handle" type="text" class="form-input" maxlength="28" required />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="prof-bio">Bio</label>
+              <textarea id="prof-bio" class="form-textarea" maxlength="220"></textarea>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="prof-lang">Preferred Language</label>
+                <select id="prof-lang" class="form-input"></select>
+              </div>
+              <div class="form-field">
+                <label for="prof-goal">Daily Problem Goal</label>
+                <input id="prof-goal" type="number" min="1" max="20" class="form-input" />
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-ghost btn-sm" id="prof-reset-btn">Reset Local Data</button>
+              <button type="submit" class="btn btn-primary">Save Preferences</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="../js/modules/profile.js"></script>
+</body>
+</html>

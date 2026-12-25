@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Assistant (Groq) — CodeArena</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/landing.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="ai-assistant">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header"></header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>AI Assistant · Powered Only by Groq</div>
+            <h1 class="page-title">CodeArena <span class="gradient-text">AI Assistant</span></h1>
+            <p class="page-subtitle">
+              Chat, explain code, debug errors, get progressive DSA hints (without spoiling full solutions),
+              and analyze Big-O complexity across Python, Java, C++, and JavaScript. API keys stay strictly on the Node.js backend.
+            </p>
+          </div>
+          <span class="badge badge-phase" id="ai-status-badge">Checking Groq backend...</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" style="padding-bottom: 3rem;">
+      <div class="container ai-layout">
+        <!-- Context / Code Input Panel -->
+        <div class="glass-card panel-card ai-context-panel">
+          <div class="panel-head">
+            <div>
+              <h3>Code &amp; Problem Context</h3>
+              <p>Optional for chat; recommended for Explain, Debug, Hint &amp; Optimize.</p>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="ai-language">Language</label>
+              <select id="ai-language" class="form-input">
+                <option value="javascript">JavaScript</option>
+                <option value="python">Python 3</option>
+                <option value="cpp">C++</option>
+                <option value="java">Java</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="ai-api-base">Backend API URL</label>
+              <input id="ai-api-base" type="text" class="form-input mono" value="/api/ai" aria-label="Backend AI API base URL" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="ai-problem-context">Problem Statement (Optional)</label>
+            <textarea id="ai-problem-context" class="form-textarea" placeholder="Paste the problem description or constraints here for targeted DSA hints..."></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="ai-code-input">Your Code</label>
+            <textarea id="ai-code-input" class="form-textarea mono ai-code-area" spellcheck="false" placeholder="Paste your Python, Java, C++, or JavaScript code here..."></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="ai-error-input">Error / Failing Output (Optional)</label>
+            <textarea id="ai-error-input" class="form-textarea mono" style="min-height: 70px;" placeholder="Paste Judge0 error, stack trace, or wrong output..."></textarea>
+          </div>
+
+          <div class="ai-quick-actions">
+            <button type="button" class="btn btn-secondary btn-sm" data-ai-quick="explain">Explain Code</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-ai-quick="debug">Debug Issue</button>
+            <button type="button" class="btn btn-outline-glow btn-sm" data-ai-quick="hint">DSA Hint</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-ai-quick="optimize">Optimize &amp; Big-O</button>
+          </div>
+        </div>
+
+        <!-- Chat Panel -->
+        <div class="glass-card ai-chat-shell">
+          <div class="ai-chat-header">
+            <div class="filter-group" id="ai-mode-tabs" role="tablist" aria-label="AI assistant mode">
+              <button type="button" class="filter-pill active" data-mode="chat">Chat</button>
+              <button type="button" class="filter-pill" data-mode="explain">Explain</button>
+              <button type="button" class="filter-pill" data-mode="debug">Debug</button>
+              <button type="button" class="filter-pill" data-mode="hint">DSA Hint</button>
+              <button type="button" class="filter-pill" data-mode="optimize">Optimize</button>
+            </div>
+            <button type="button" class="btn btn-ghost btn-sm" id="ai-clear-chat">Clear Chat</button>
+          </div>
+
+          <div class="ai-messages" id="ai-messages" aria-live="polite"></div>
+
+          <form class="ai-composer" id="ai-chat-form">
+            <label for="ai-prompt-input" class="sr-only">Ask the AI assistant</label>
+            <textarea
+              id="ai-prompt-input"
+              class="form-textarea ai-prompt-area"
+              placeholder="Ask a coding question, request a DSA hint, or describe your bug... (Ctrl+Enter to send)"
+            ></textarea>
+            <div class="ai-composer-bar">
+              <span class="arena-hint-text" id="ai-mode-hint">Mode: Chat · Backend-only Groq key</span>
+              <button type="submit" class="btn btn-primary btn-sm" id="ai-send-btn">Send to Groq</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="../js/modules/ai-assistant.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "id": "CA-242",
+  "slug": "valid-anagram",
+  "title": "Valid Anagram",
+  "shortTitle": "Anagram",
+  "difficulty": "Easy",
+  "topics": ["Strings", "Hash Map"],
+  "targetTime": "O(n)",
+  "description": "Given two strings s and t, return true if t is an anagram of s, and false otherwise.",
+  "examples": [
+    "Input: s = \"anagram\", t = \"nagaram\"\nOutput: true",
+    "Input: s = \"rat\", t = \"car\"\nOutput: false"
+  ],
+  "constraints": [
+    "1 <= s.length, t.length <= 5 * 10^4",
+    "s and t consist of lowercase English letters"
+  ],
+  "hint": "Count character frequencies in s and subtract them while scanning t.",
+  "sandbox": {
+    "fnName": "isAnagram",
+    "brief": "Return true if strings s and t are anagrams.",
+    "starterCode": "function isAnagram(s, t) {\n  if (s.length !== t.length) return false;\n  const counts = new Map();\n  for (const ch of s) counts.set(ch, (counts.get(ch) || 0) + 1);\n  for (const ch of t) {\n    const next = (counts.get(ch) || 0) - 1;\n    if (next < 0) return false;\n    counts.set(ch, next);\n  }\n  return true;\n}",
+    "solutionCode": "function isAnagram(s, t) {\n  if (s.length !== t.length) return false;\n  const counts = {};\n  for (const ch of s) counts[ch] = (counts[ch] || 0) + 1;\n  for (const ch of t) {\n    if (!counts[ch]) return false;\n    counts[ch]--;\n  }\n  return true;\n}",
+    "testCases": [
+      { "label": "Case 1", "args": ["anagram", "nagaram"], "expected": true },
+      { "label": "Case 2", "args": ["rat", "car"], "expected": false },
+      { "label": "Case 3", "args": ["aacc", "ccac"], "expected": false },
+      { "label": "Case 4", "args": ["listen", "silent"], "expected": true }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+[
+  "ca-001-two-sum.json",
+  "ca-003-longest-substring.json",
+  "ca-020-valid-parentheses.json",
+  "ca-053-maximum-subarray.json",
+  "ca-070-climbing-stairs.json",
+  "ca-102-binary-tree-level-order.json",
+  "ca-121-buy-sell-stock.json",
+  "ca-125-valid-palindrome.json",
+  "ca-146-lru-cache.json",
+  "ca-200-number-of-islands.json",
+  "ca-217-contains-duplicate.json",
+  "ca-242-valid-anagram.json",
+  "ca-295-find-median-stream.json",
+  "ca-322-coin-change.json",
+  "ca-042-trapping-rain-water.json",
+  "ca-704-binary-search.json"
+]

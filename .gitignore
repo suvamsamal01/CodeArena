@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+*.local
+
+# Private Keys & Firebase Service Account Credentials
+*.pem
+*.key
+*.p12
+*firebase-adminsdk*.json
+serviceAccountKey*.json
+
+# Logs, Build & OS Files
+*.log
+npm-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Environment secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Private keys
+*.pem
+*.key
+serviceAccountKey*.json

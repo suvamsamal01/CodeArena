@@ -1,0 +1,17 @@
+{
+  "id": "CA-200",
+  "slug": "number-of-islands",
+  "title": "Number of Islands",
+  "difficulty": "Medium",
+  "topics": ["Graphs", "DFS"],
+  "targetTime": "O(m·n)",
+  "description": "Given an m x n 2D grid map of '1's (land) and '0's (water), count the number of distinct islands connected horizontally or vertically.",
+  "examples": [
+    "Input: 4x5 grid with three separate clusters\nOutput: 3"
+  ],
+  "constraints": [
+    "1 <= m, n <= 300",
+    "grid[i][j] is '0' or '1'"
+  ],
+  "hint": "When encountering unvisited land, increment the island count and flood-fill its neighbors via DFS/BFS."
+}

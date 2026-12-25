@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard — CodeArena</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/landing.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="dashboard">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header"></header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Dashboard Module · Local Preview</div>
+            <h1 class="page-title" id="dash-greeting">Student Dashboard</h1>
+            <p class="page-subtitle">
+              Tracks problems you solve in the live JS sandbox, bookmarks, and contest reminders using browser
+              <code>localStorage</code>.
+            </p>
+          </div>
+          <a href="./practice.html#sandbox" class="btn btn-primary">Solve a Problem</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="kpi-grid" id="dash-kpis"></div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="glass-card panel-card">
+          <div class="panel-head">
+            <div>
+              <h3>Daily Coding Streak</h3>
+              <p id="dash-streak-subtitle">Solve at least 1 problem today to keep your streak alive.</p>
+            </div>
+            <span class="badge badge-purple" id="dash-streak-badge">0 day streak</span>
+          </div>
+          <div class="streak-week-grid" id="dash-streak-week"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container dual-grid">
+        <div class="glass-card panel-card">
+          <div class="panel-head">
+            <div>
+              <h3>Difficulty Breakdown</h3>
+              <p>Live counts across all JSON problems.</p>
+            </div>
+            <a href="./practice.html" class="badge badge-purple">Practice →</a>
+          </div>
+          <div class="progress-stack" id="dash-difficulty-bars"></div>
+        </div>
+
+        <div class="glass-card panel-card">
+          <div class="panel-head">
+            <div>
+              <h3>Recent Sandbox Activity</h3>
+              <p>Accepted runs recorded locally in this browser.</p>
+            </div>
+            <span class="badge badge-live">Live Store</span>
+          </div>
+          <div class="activity-list" id="dash-activity"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container dual-grid">
+        <div class="glass-card panel-card">
+          <div class="panel-head">
+            <div>
+              <h3>Saved Bookmarks</h3>
+              <p>Problems starred from Practice or Home.</p>
+            </div>
+          </div>
+          <div class="contest-list" id="dash-bookmarks"></div>
+        </div>
+
+        <div class="glass-card panel-card">
+          <div class="panel-head">
+            <div>
+              <h3>Contest Reminders</h3>
+              <p>Upcoming rounds you flagged.</p>
+            </div>
+            <a href="./contests.html" class="badge badge-phase">Manage →</a>
+          </div>
+          <div class="contest-list" id="dash-reminders"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" style="padding-bottom: 3rem;">
+      <div class="container">
+        <div class="section-bar">
+          <h2>Recommended Skill Tracks</h2>
+          <a href="../index.html#tracks" class="btn btn-ghost btn-sm">All Tracks →</a>
+        </div>
+        <div class="track-mini-grid" id="dash-tracks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="../js/modules/dashboard.js"></script>
+</body>
+</html>

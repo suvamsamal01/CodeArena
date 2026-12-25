@@ -1,0 +1,17 @@
+{
+  "id": "CA-102",
+  "slug": "binary-tree-level-order",
+  "title": "Binary Tree Level Order Traversal",
+  "difficulty": "Medium",
+  "topics": ["Trees", "BFS"],
+  "targetTime": "O(n)",
+  "description": "Given the root of a binary tree, return the level-order traversal of its nodes' values from left to right, level by level.",
+  "examples": [
+    "Input: root = [3,9,20,null,null,15,7]\nOutput: [[3],[9,20],[15,7]]"
+  ],
+  "constraints": [
+    "0 <= number of nodes <= 2000",
+    "-1000 <= Node.val <= 1000"
+  ],
+  "hint": "Use a FIFO queue and snapshot queue.length at the start of each level."
+}

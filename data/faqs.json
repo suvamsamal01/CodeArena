@@ -1,0 +1,22 @@
+[
+  {
+    "q": "How do I add a new coding problem without editing HTML?",
+    "a": "Create a new JSON file inside data/problems/ (for example ca-400-my-problem.json) and add its filename to data/problems/index.json. It automatically appears on both the Landing Page and the Practice page. Add a sandbox block to make it live-runnable in JavaScript too."
+  },
+  {
+    "q": "How do I add or reorder navigation links across every page?",
+    "a": "Edit data/config/navigation.json once. The reusable navbar and footer components automatically render the updated links across index.html and every page inside pages/."
+  },
+  {
+    "q": "Are Dashboard, Leaderboard, and Profile connected to a real backend yet?",
+    "a": "No — they run transparently as Local Preview modules backed by localStorage (so problems you solve, bookmarks, contest reminders, and profile edits persist in your browser). Real authentication, MongoDB sync, and live Judge0 judging arrive in Phases 5–7."
+  },
+  {
+    "q": "How do I add a new programming language option?",
+    "a": "Add an entry to data/config/languages.json with its id, label, extension, status, and Judge0 language ID. Every sandbox selector automatically picks it up."
+  },
+  {
+    "q": "Will CodeArena support desktop, tablet, and mobile screens?",
+    "a": "Yes. Every page shares the same fluid CSS Grid tokens, responsive breakpoints, and slide-over mobile navigation drawer."
+  }
+]

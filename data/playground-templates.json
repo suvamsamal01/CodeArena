@@ -1,0 +1,26 @@
+[
+  {
+    "id": "hello-arena",
+    "title": "Hello CodeArena",
+    "description": "Quick starter script demonstrating console output, loops, and arrays.",
+    "code": "// Write any JavaScript code below and click Run (or press Ctrl+Enter)\nconst skills = ['Arrays', 'Hash Maps', 'Trees', 'Graphs', 'DP'];\n\nconsole.log('Welcome to CodeArena Playground!');\nconsole.log('Skills to master:', skills.join(' → '));\n\nconst squares = [1, 2, 3, 4, 5].map((n) => n * n);\nconsole.log('Squares:', squares);\n"
+  },
+  {
+    "id": "two-pointers",
+    "title": "Two Pointers Pattern",
+    "description": "Find if a sorted array has a pair that sums to a target in O(n) time.",
+    "code": "function hasPairWithSum(arr, target) {\n  let left = 0;\n  let right = arr.length - 1;\n\n  while (left < right) {\n    const sum = arr[left] + arr[right];\n    if (sum === target) return [arr[left], arr[right]];\n    if (sum < target) left++;\n    else right--;\n  }\n  return null;\n}\n\nconsole.log('Pair for 10:', hasPairWithSum([1, 2, 4, 6, 8, 9], 10));\nconsole.log('Pair for 20:', hasPairWithSum([1, 2, 4, 6, 8, 9], 20));\n"
+  },
+  {
+    "id": "fibonacci-dp",
+    "title": "Fibonacci (Memoized DP)",
+    "description": "Compare naive recursion intuition with fast O(n) memoization.",
+    "code": "function fib(n, memo = {}) {\n  if (n <= 1) return n;\n  if (memo[n] !== undefined) return memo[n];\n  memo[n] = fib(n - 1, memo) + fib(n - 2, memo);\n  return memo[n];\n}\n\nconst firstTen = Array.from({ length: 10 }, (_, i) => fib(i));\nconsole.log('First 10 Fibonacci:', firstTen);\nconsole.log('fib(30):', fib(30));\n"
+  },
+  {
+    "id": "bfs-grid",
+    "title": "BFS Shortest Path",
+    "description": "Run Breadth-First Search on a small adjacency list graph.",
+    "code": "const graph = {\n  A: ['B', 'C'],\n  B: ['D', 'E'],\n  C: ['F'],\n  D: [],\n  E: ['F'],\n  F: []\n};\n\nfunction bfs(start) {\n  const visited = new Set([start]);\n  const queue = [start];\n  const order = [];\n\n  while (queue.length > 0) {\n    const node = queue.shift();\n    order.push(node);\n    for (const next of graph[node]) {\n      if (!visited.has(next)) {\n        visited.add(next);\n        queue.push(next);\n      }\n    }\n  }\n  return order;\n}\n\nconsole.log('BFS traversal from A:', bfs('A').join(' -> '));\n"
+  }
+]
