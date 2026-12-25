@@ -1,4 +1,4 @@
-# CodeArena
+# CodeArena⚡
 
 A full-stack online coding platform inspired by LeetCode and HackerRank — built with a modular Vanilla JS frontend, **Monaco Editor**, **Node.js + Express + MongoDB**, **Firebase Google Authentication**, **Groq AI Assistant**, **self-hosted Judge0 code execution**, and optional **GitHub OAuth**.
 
